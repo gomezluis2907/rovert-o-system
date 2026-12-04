@@ -5,9 +5,9 @@
 // CONFIGURACIÓN ESP32 DEL ROVER
 // ===============================
 
-// MAC Wi-Fi STA real de la ESP32 Ground Station entregada por Telecomunicaciones.
+// MAC Wi-Fi STA real de la ESP32 Ground Station actual.
 static const uint8_t GROUND_STATION_MAC[6] = {
-    0x8C, 0x94, 0xDF, 0x70, 0x64, 0x34
+    0xF8, 0xB3, 0xB7, 0x26, 0x31, 0x54
 };
 
 // Ambos nodos ESP-NOW DEBEN usar el mismo canal.
